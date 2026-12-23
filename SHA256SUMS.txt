@@ -1,0 +1,2 @@
+dfbb03c421161dee0188c1c51c6f81fdd67b4a8e5c50a25ec57bd6ebd661921a  VBA-0.10-win-x64.zip
+d34ba3c06c576a9086097aad501ae4627ce9a6f9ba8b2b3dbd62f367a196acee  VBA/VBA.exe
